@@ -12,3 +12,4 @@ Chrome CDP 驱动的即梦AI视频生成桥接工具，在 dreamina CLI OAuth �
 ## 原理
 通过 Chrome DevTools Protocol 操控已登录的即梦网页，直接调用即梦内部API，效果等同于 dreamina CLI。
 
+VPN测试 Mon Jun 22 08:49:33 CST 2026
